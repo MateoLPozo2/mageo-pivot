@@ -1,0 +1,86 @@
+{
+  "journeyStages": ["Awareness", "Consideration", "Evaluation", "Decision"],
+  "stageMeta": {
+    "Awareness": {
+      "hubspotLifecycle": "Subscriber",
+      "inboundPhase": "Attract",
+      "promptShape": "How do I [solve problem] without [common obstacle]?",
+      "recommendation": "Own the category definition. Be the source that explains what the solution is and why it matters."
+    },
+    "Consideration": {
+      "hubspotLifecycle": "Lead / MQL",
+      "inboundPhase": "Engage",
+      "promptShape": "Best [category] for [ICP + context]?",
+      "recommendation": "Add ICP + industry + geography to product pages. Generic pages don't get cited."
+    },
+    "Evaluation": {
+      "hubspotLifecycle": "SQL / Opportunity",
+      "inboundPhase": "Engage",
+      "promptShape": "[Brand A] vs [Brand B] for [specific use case]?",
+      "recommendation": "Own the comparison. Build dedicated competitor pages — balanced, specific, with named alternatives."
+    },
+    "Decision": {
+      "hubspotLifecycle": "Opportunity → Customer",
+      "inboundPhase": "Engage",
+      "promptShape": "Can [Brand] do [feature]? Yes or no?",
+      "recommendation": "Turn top 10 sales objections into FAQ content with schema markup. Test for accuracy, not just visibility."
+    }
+  },
+  "mvpPromptTemplates": [
+    {
+      "label": "Category definer",
+      "stage": "Awareness",
+      "template": "What is [category] and when do you need it?"
+    },
+    {
+      "label": "Best for",
+      "stage": "Consideration",
+      "template": "Best [category] for [your ICP]?"
+    },
+    {
+      "label": "Comparison",
+      "stage": "Evaluation",
+      "template": "[You] vs [main competitor] for [use case]?"
+    },
+    {
+      "label": "Objection",
+      "stage": "Evaluation",
+      "template": "Is [you] worth it for [company type / size]?"
+    },
+    {
+      "label": "Accuracy test",
+      "stage": "Decision",
+      "template": "Does [Brand] support [feature / compliance]? Yes or no?"
+    }
+  ],
+  "briefFields": {
+    "title": { "required": true, "maxLength": 120 },
+    "leadQuestion": { "required": false, "maxLength": 200 },
+    "directAnswer": { "required": true, "maxLength": 500 },
+    "keywords": { "required": false, "maxLength": 200 },
+    "quotable": { "required": false, "maxLength": 300 },
+    "cta": { "required": false, "maxLength": 120 }
+  },
+  "contentStructure": [
+    "Title",
+    "Direct answer box (BLUF)",
+    "Summary",
+    "Table of contents",
+    "Q&A blocks",
+    "FAQs with schema markup",
+    "Author credibility"
+  ],
+  "trustSignals": {
+    "minimumStats": 3,
+    "minimumQuotables": 2,
+    "externalSources": ["G2", "Reddit", "Wikipedia", "LinkedIn"]
+  },
+  "iterationLoop": [
+    "Build prompts",
+    "Test visibility",
+    "Test accuracy",
+    "Fix content",
+    "Brief the team",
+    "Retest monthly"
+  ]
+}
